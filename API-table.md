@@ -19,4 +19,6 @@
 
 ***
 
+* 서정인's notion link API구현 정리 (페이지 편집 가능)
 
+https://www.notion.so/API-16e0256cbcbf4cbf99cffba472fefebe
